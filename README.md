@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rahul Prajapati 👋
 
-<!--
-**rahuldevphp/rahuldevphp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## WordPress Backend Developer
 
-Here are some ideas to get you started:
+💼 6+ Years Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- WordPress
+- PHP
+- WooCommerce
+- Laravel
+- REST API
+- MySQL
+- Git
+
+### Experience
+- WordPress Backend Development
+- Custom Plugin Development
+- API Integration
+- WooCommerce Customization
+
+### Connect With Me
+- LinkedIn: https://www.linkedin.com/in/rahul-prajapati-26a268116/
+- Email: p.rahul5892@gmail.com
+
+### Current Goal
+Looking for WordPress Backend & PHP Developer opportunities.
